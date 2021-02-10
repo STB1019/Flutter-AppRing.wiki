@@ -4,6 +4,7 @@ _In this deploy, the entire Bluetooth stack is managed by plugin [Flutter Blueto
 # Logic Business
 
 ![evolutionscanner](https://user-images.githubusercontent.com/676052/107576140-092a7580-6bf1-11eb-8089-3ec63d17c62b.jpg)
+[Commit reference](https://github.com/STB1019/Flutter-AppRing/commit/aafcd891a2e95d5adf8ed1d6646d927c0354c1d9)
 
 
 App implements a Scanner, an entity with the goal to provide any Bluetooth device available in the area, one by one. Every single device will be collected into a list used to show data in UI.
