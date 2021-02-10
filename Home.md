@@ -12,7 +12,7 @@ If no link is provided, all the code and design used come from flutter.dev and d
 ## Database
 -coming soon-
 ## Bluetooth
-[1 Scan Device](https://github.com/STB1019/Flutter-AppRing/wiki/ScanDevice)
+[1 Scan local area looking visible Bluetooth Device](https://github.com/STB1019/Flutter-AppRing/wiki/Step-1:-scan-local-area-looking-visibile-bluetooth-device)
 ## Wifi
 -coming soon-
 ## BLOC
