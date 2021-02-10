@@ -16,4 +16,4 @@ If no link is provided, all the code and design used come from flutter.dev and d
 ## Wifi
 -coming soon-
 ## BLOC
--coming soon-
+[Stream Manager](https://github.com/STB1019/Flutter-AppRing/wiki/BLOC:-Stream-Manager)
