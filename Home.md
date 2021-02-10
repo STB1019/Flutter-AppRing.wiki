@@ -12,7 +12,7 @@ If no link is provided, all the code and design used come from flutter.dev and d
 ## Database
 -coming soon-
 ## Bluetooth
--coming soon-
+[1 Scan Device](https://github.com/STB1019/Flutter-AppRing/wiki/ScanDevice)
 ## Wifi
 -coming soon-
 ## BLOC
