@@ -18,3 +18,10 @@ There are three parts:
 
 # Scanning Session
 
+## First Step: set Radio
+
+## Second Step: start scanning
+
+## Third Step: show devices in the area
+
+## Optional Step: stop scanning 
